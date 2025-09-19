@@ -22,3 +22,20 @@ PIMPL 技术通过以下方式解决了这个问题：
 
 传统方式（没有 PIMPL）
 MyClass.h
+#include <string>
+#include <vector>
+// 可能还有其他很多依赖的头文件
+
+class MyClass {
+public:
+    MyClass();
+    ~MyClass();
+    void doSomething();
+
+private:
+    std::string name;
+    std::vector<int> data;
+    // 一个私有 helper 方法
+    void helperFunction();
+    // 将来可能会增加更多私有成员...
+};
