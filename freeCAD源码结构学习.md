@@ -81,3 +81,4 @@ FreeCAD 有一套统一的、分等级的消息系统。
 4. 桥梁作用（Bridge）: 通过 PyObjectBase 和 Interpreter，它奠定了 FreeCAD 强大的 C++/Python 混合编程能力的基础。
 
 **简单来说，** src/Base **目录提供了 FreeCAD 作为一个复杂工程应用程序所需的一切底层、非图形化的工具和基础设施。 它是整个项目稳定性和功能的基石**。当你在 FreeCAD 中操作一个对象的位置、在报告视图中看到一条警告信息、或者修改一项用户偏好时，其底层最终都是在调用 src/Base 目录中某个类的功能。
+<img width="400" height="307" alt="image" src="https://github.com/user-attachments/assets/ed064bda-7594-48f8-bd8d-6c52de522164" />
