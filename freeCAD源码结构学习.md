@@ -1,6 +1,8 @@
 # Base目录
+## 核心定位
 Base目录是freeCAD的地城工具库和实用程序库。包含所有不依赖于任何其他freeCAD模块的基础功能，并且几乎所有的其他模块都会链接并依赖于Base库
 ```
+##目录结构
 src/Base/
 ├── CMakeLists.txt           # 定义如何构建 Base 库的 CMake 文件
 ├── Application.cpp          # 封装了应用程序级单例和初始化/终止例程
@@ -31,3 +33,11 @@ src/Base/
 ├── swigpyrun.in             # SWIG 生成 Python 绑定时使用的模板
 └── ...
 ```
+##核心功能模块
+###1.数学类
+这是Base库中的常用类：用于表示几何和变换
+* Vector3d: 表示三维空间中的一个点或方向向量。提供点积、叉积、标准化等操作。
+* Matrix4D: 表示一个 4x4 齐次变换矩阵，用于进行缩放、旋转、平移等复杂的空间变换。
+* Rotation: 用多种方式（轴角、四元数）表示三维旋转。可以与矩阵相互转换。
+* Placement: 一个非常关键的类。表示一个刚体在空间中的完整位姿，包含一个 Vector3d（位置）和一个 Rotation（方向）。几乎所有 FreeCAD 对象都有一个 Placement 属性。
+* BoundBox: 轴对齐边界框（AABB），用于快速进行碰撞检测和视图裁剪。
